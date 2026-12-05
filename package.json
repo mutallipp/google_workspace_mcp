@@ -1,0 +1,45 @@
+{
+  "name": "@mutallip/google-workspace-mcp",
+  "version": "2.8.0",
+  "description": "npm launcher for the Google Workspace MCP server",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mutallipp/google_workspace_mcp.git"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "google-workspace-mcp": "bin/google-workspace-mcp.cjs"
+  },
+  "files": [
+    "bin/google-workspace-mcp.cjs",
+    "auth/",
+    "core/",
+    "gmail/",
+    "gcalendar/",
+    "gchat/",
+    "gcontacts/",
+    "gdocs/",
+    "gdrive/",
+    "gforms/",
+    "gsearch/",
+    "gsheets/",
+    "gslides/",
+    "gtasks/",
+    "gappsscript/",
+    "main.py",
+    "fastmcp_server.py",
+    "pyproject.toml",
+    "uv.lock",
+    "README.md",
+    "README.npm.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
+}
