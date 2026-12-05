@@ -1,5 +1,7 @@
 <!-- mcp-name: io.github.taylorwilsdon/workspace-mcp -->
 
+> 本仓库维护 npm 启动入口；安装和配置方法见 [npm 使用说明](README.npm.md)。
+
 <div align="center">
 
 # <span style="color:#cad8d9">Google Workspace MCP Server</span> <img src="https://github.com/user-attachments/assets/b89524e4-6e6e-49e6-ba77-00d6df0c6e5c" width="80" align="right" />
